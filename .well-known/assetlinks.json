@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.invox.game",
+      "sha256_cert_fingerprints": [
+        "65:A1:85:9B:CC:69:FD:9C:29:32:AA:51:DE:86:0E:A3:B5:D9:12:7A:34:36:2E:A4:59:9B:44:ED:D4:14:EE:0B"
+      ]
+    }
+  }
+]
